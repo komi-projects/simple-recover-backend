@@ -1,0 +1,25 @@
+{
+  "name": "simple-recover-backend",
+  "version": "1.0.0",
+  "description": "SimpleRecover webhook receiver and dashboard API",
+  "main": "webhook-server.js",
+  "scripts": {
+    "start": "node webhook-server.js",
+    "api": "node dashboard-api.js",
+    "setup": "node setup-products.js",
+    "dev": "concurrently \"npm run start\" \"npm run api\""
+  },
+  "dependencies": {
+    "stripe": "^14.0.0",
+    "express": "^4.18.2",
+    "better-sqlite3": "^9.0.0",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
